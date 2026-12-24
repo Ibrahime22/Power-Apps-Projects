@@ -1,89 +1,69 @@
-
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/9a6f896268576df167e34b0ee1701a5fc9356359/Accueil%20Moussidale.png)
-
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/ff6166af7cbaf77edbfa5e46ba264ef001f2e708/Membre.png)
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/b995a22fea890781f2f07da89a0bf435a50354f7/Reunion.png)
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/eb9240a388a628f6b0f01cbfbe238100308f4adb/Cotisation.png)
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/89f54e5d641ab96be79e06fdf425f271aaa7a37f/presence.png)
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/bb1c576ce948410870097cacdf89edb402d013f5/Role.png) 
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/401d1874c692c6097c9f5616532acf42c8e4e0fd/Ajout.png) 
-
-## Gestion de tickets
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/6179bae559bee2d61e40b5cf6e996836acd5e20b/Accueil%20%20t.png)
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/c9d16d209e40fc2aca156635413c498639a1fdbd/demande%20It.png)
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/8ba007e4e2794348d9a530171ed4d02a2d43bd63/utilisateur.png)
-![ image alt ](https://github.com/Ibrahime22/Power-Apps-Projects/blob/a537c044f5cb29f2a15fce3383af4bd07f0e910b/Ajout%20ticket.png)
-
-
-# 🚀 Power Apps - Applications de l'Association
+# Applications Power Apps pour l'association
 
 ![Power Apps](https://img.shields.io/badge/Power%20Apps-Microsoft-blue?logo=microsoft-powerapps&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-Microsoft-0066FF?logo=powerautomate&logoColor=white)
 
-Ce dépôt contient deux applications Power Apps développées pour l’association :
+Deux applications Microsoft Power Apps développées pour une association : la gestion de ses membres et de ses réunions, et le suivi des demandes informatiques.
 
----
-
-## 📌 Applications
-
-### 1️⃣ Gestion de tickets
-Application dédiée au suivi et à la gestion des demandes ou tickets.  
-Permet aux utilisateurs de créer, suivre et clôturer des tickets efficacement.
-
-### 2️⃣ Moussidale Thierno Samba
-Application complète pour la gestion de l’association :  
-- Gestion des membres (nom, prénom, téléphone, email, quartier, sexe)  
-- Suivi des cotisations (payé / non payé)  
-- Gestion des présences et absences  
-- Organisation des réunions mensuelles  
-- Gestion des rôles (admin, trésorier, secrétaire, membre)  
+> Moussidale Thierno Samba a été la première version du logiciel de l'association. Sa version complète, en C# et JavaScript, est dans le dépôt [reunion-mensuelle](https://github.com/Ibrahime22/reunion-mensuelle).
 
 ---
 
-## 📂 Contenu du dépôt
-- `TicketApp.zip`  
-- `MoussidaleApp.zip`  
+## 1. Moussidale Thierno Samba : gestion de l'association
+
+- Membres : nom, prénom, téléphone, courriel, quartier, sexe
+- Cotisations : payé ou non payé
+- Présences et absences
+- Réunions mensuelles
+- Rôles : administrateur, trésorier, secrétaire, membre
+
+![Accueil](captures/moussidale/accueil.png)
+
+| Membres | Réunions |
+|---|---|
+| ![Membres](captures/moussidale/membres.png) | ![Réunions](captures/moussidale/reunions.png) |
+| **Cotisations** | **Présences** |
+| ![Cotisations](captures/moussidale/cotisations.png) | ![Présences](captures/moussidale/presences.png) |
+| **Rôles** | **Ajout** |
+| ![Rôles](captures/moussidale/roles.png) | ![Ajout](captures/moussidale/ajout.png) |
+
+Package : [`packages/moussidale-thierno-samba.zip`](packages/moussidale-thierno-samba.zip)
 
 ---
 
-## 🖼️ Aperçu des applications
+## 2. Gestion de tickets
 
-### Gestion de tickets
-![TicketApp](./screenshots/ticket_app.png)
+Application pour créer, suivre et clôturer les demandes informatiques.
 
-### Moussidale Thierno Samba
-![MoussidaleApp](./screenshots/moussidale_app.png)
+| Accueil | Demande informatique |
+|---|---|
+| ![Accueil](captures/tickets/accueil.png) | ![Demande](captures/tickets/demande-it.png) |
+| **Utilisateurs** | **Ajout d'un ticket** |
+| ![Utilisateurs](captures/tickets/utilisateurs.png) | ![Ajout](captures/tickets/ajout-ticket.png) |
 
-> ⚠️ Remarque : Les fichiers `.zip` contiennent les packages exportés depuis Power Apps.
-
----
-
-## ⚙️ Installation et utilisation
-
-1. Télécharger le fichier ZIP correspondant à l’application.
-2. Aller sur [Power Apps](https://make.powerapps.com/).  
-3. Cliquer sur **Importer un package** et sélectionner le fichier `.zip`.
-4. Suivre les instructions pour importer l’application.
-5. L’application est prête à être utilisée.
+Package : [`packages/gestion-tickets.zip`](packages/gestion-tickets.zip)
 
 ---
 
-## 📊 Fonctionnalités principales
+## Fonctionnalités principales
 
-- Centralisation des données de l’association  
-- Suivi automatisé des cotisations et présences  
-- Notifications et rappels automatiques (via Power Automate)  
-- Gestion de différents rôles avec accès contrôlé  
-- Organisation et suivi des réunions mensuelles  
+- Centralisation des données de l'association
+- Suivi des cotisations et des présences
+- Notifications et rappels automatiques (Power Automate)
+- Rôles avec accès contrôlé
+- Organisation et suivi des réunions mensuelles
 
----
+## Installer une application
 
-## 🔗 Liens utiles
-- [Power Apps](https://make.powerapps.com/)  
-- [Power Automate](https://flow.microsoft.com/)  
-- [Documentation Microsoft](https://learn.microsoft.com/power-platform/)
+1. Télécharger le fichier `.zip` de l'application dans le dossier `packages`.
+2. Ouvrir [Power Apps](https://make.powerapps.com/).
+3. Choisir **Applications** → **Importer une application** (package `.zip`) et sélectionner le fichier.
+4. Associer les connexions demandées, puis **Importer**.
 
----
+## Technologies
 
-## 💡 Objectif
-Automatiser et simplifier la gestion de l’association, améliorer la participation des membres, centraliser les informations et faciliter le suivi des activités.
+Microsoft Power Apps, Power Automate.
+
+## Auteur
+
+**Ibrahima Diallo** · [GitHub](https://github.com/Ibrahime22) · [LinkedIn](https://www.linkedin.com/in/ibrahima-diallo-31b52b160)
