@@ -1,5 +1,7 @@
 # Applications Power Apps pour l'association
 
+**Français** · [English](README.en.md)
+
 ![Power Apps](https://img.shields.io/badge/Power%20Apps-Microsoft-blue?logo=microsoft-powerapps&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power%20Automate-Microsoft-0066FF?logo=powerautomate&logoColor=white)
 
@@ -63,6 +65,10 @@ Package : [`packages/gestion-tickets.zip`](packages/gestion-tickets.zip)
 ## Technologies
 
 Microsoft Power Apps, Power Automate.
+
+## Licence
+
+[MIT](LICENSE)
 
 ## Auteur
 
